@@ -1,0 +1,9 @@
+[en]
+JBE_MENU_COSTUMES_TITLE = Выберите костюм
+JBE_MENU_COSTUMES_0 = Снять костюм
+JBE_MENU_COSTUMES_1 = Чебурашка
+JBE_MENU_COSTUMES_2 = Корова
+JBE_MENU_COSTUMES_3 = Демон
+JBE_MENU_COSTUMES_4 = Эльф
+JBE_MENU_COSTUMES_5 = Гена
+JBE_MENU_COSTUMES_6 = Кот в сапогах

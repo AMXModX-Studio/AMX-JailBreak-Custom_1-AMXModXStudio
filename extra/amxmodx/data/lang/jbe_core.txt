@@ -1,0 +1,369 @@
+[en]
+JBE_HUD_DAY = День %d,
+JBE_HUD_DAY_WEEK_0 = Начало игры
+JBE_HUD_DAY_WEEK_1 = Понедельник
+JBE_HUD_DAY_WEEK_2 = Вторник
+JBE_HUD_DAY_WEEK_3 = Среда
+JBE_HUD_DAY_WEEK_4 = Четверг
+JBE_HUD_DAY_WEEK_5 = Пятница
+JBE_HUD_DAY_WEEK_6 = Суббота
+JBE_HUD_DAY_WEEK_7 = Воскресенье
+
+JBE_HUD_GAME_MODE = Режим: %L %s
+JBE_HUD_GAME_MODE_0 = Рестарт игры
+JBE_HUD_GAME_MODE_1 = Обычный день
+JBE_HUD_GAME_MODE_2 = Свободный день
+JBE_HUD_GAME_MODE_3 = Игровой день
+
+JBE_HUD_CHIEF = Начальник: %L%s
+JBE_HUD_CHIEF_NOT = Не назначен
+JBE_HUD_CHIEF_ALIVE =
+JBE_HUD_CHIEF_DEAD = Мёртв
+JBE_HUD_CHIEF_DISCONNECT = Отключился
+JBE_HUD_CHIEF_FREE = Освобождён
+
+JBE_HUD_PRISONERS = Заключенные: %d|%d
+JBE_HUD_GUARD = Охранники: %d|%d
+
+JBE_HUD_NOT_FREE =
+JBE_HUD_HAS_FREE = ^n^nОсвобождённые:
+JBE_HUD_NOT_WANTED =
+JBE_HUD_HAS_WANTED = ^n^nРазыскиваются:
+
+
+JBE_MENU_TEAM_TITLE = Выбор команды^n\dБаланс: %d заключенных, 1 охранник
+JBE_MENU_TEAM_PRISONERS = Заключённые
+JBE_MENU_TEAM_GUARDS = Охранники
+JBE_MENU_TEAM_RANDOM = Случайный выбор
+JBE_MENU_TEAM_SPECTATOR = Зритель
+
+JBE_MENU_SKIN_TITLE = Выбор одежды
+JBE_MENU_SKIN_ORANGE = Оранжевая
+JBE_MENU_SKIN_GRAY = Серая
+JBE_MENU_SKIN_YELLOW = Желтая
+JBE_MENU_SKIN_BLUE = Синяя
+JBE_MENU_SKIN_BLACK = Чёрная
+
+
+JBE_MENU_WEAPONS_GUARD_TITLE = Выберите оружие
+JBE_MENU_WEAPONS_GUARD_AK47 = Калаш
+JBE_MENU_WEAPONS_GUARD_M4A1 = Эмка
+JBE_MENU_WEAPONS_GUARD_AWP = Авп
+JBE_MENU_WEAPONS_GUARD_XM1014 = Дробовик
+
+
+JBE_MENU_MAIN_TITLE = Главное меню
+JBE_MENU_MAIN_SHOP = Магазин
+JBE_MENU_MAIN_MONEY_TRANSFER = Денежный перевод
+JBE_MENU_MAIN_COSTUMES = Костюмы
+JBE_MENU_MAIN_LAST_PN = Последний заключенный
+JBE_MENU_MAIN_CHIEF = Меню начальника
+JBE_MENU_MAIN_TAKE_CHIEF = Стать начальником
+JBE_MENU_MAIN_TEAM = Выбор команды
+JBE_MENU_MAIN_VIP = Вип меню
+JBE_MENU_MAIN_ADMIN = Админ меню
+JBE_MENU_MAIN_SUPER_ADMIN = Супер админ меню
+JBE_MENU_MAIN_MANAGE_SOUND = Управление звуками
+
+JBE_MENU_SHOP_PRISONERS_TITLE = Магазин по категориям^n\dВаша скидка: %d%%
+JBE_MENU_SHOP_PRISONERS_WEAPONS = Оружие
+JBE_MENU_SHOP_PRISONERS_ITEMS = Предметы
+JBE_MENU_SHOP_PRISONERS_SKILLS = Умения
+JBE_MENU_SHOP_PRISONERS_OTHER = Остальное
+
+JBE_MENU_SHOP_WEAPONS_TITLE = Покупка оружия
+JBE_MENU_SHOP_WEAPONS_SHARPENING = Заточка
+JBE_MENU_SHOP_WEAPONS_SCREWDRIVER = Отвертка
+JBE_MENU_SHOP_WEAPONS_BALISONG = Нож-Бабочка
+JBE_MENU_SHOP_WEAPONS_GLOCK18 = Glock 18
+JBE_MENU_SHOP_WEAPONS_USP = USP
+JBE_MENU_SHOP_WEAPONS_DEAGLE = Deagle
+
+JBE_CHAT_ID_SHOP_WEAPON_HELP = !yЧтобы !tвытащить оружие !yнажмите !g'x'!y, чтобы !tспрятать оружие !yповторно нажмите !g'x'!y.
+JBE_CHAT_ID_SHOP_WEAPON_BLOCKED = !yИспользование оружия !tзапрещено!y во время проведения игр.
+
+JBE_MENU_SHOP_ITEMS_TITLE = Покупка предметов
+JBE_MENU_SHOP_ITEMS_LATCHKEY = Отмычка
+JBE_MENU_SHOP_ITEMS_FLASHBANG = Светошумовая граната
+JBE_MENU_SHOP_ITEMS_KOKAIN = Доза кокаина
+JBE_MENU_SHOP_ITEMS_STIMULATOR = Стимулятор
+JBE_MENU_SHOP_ITEMS_FROST_GRENADE = Граната-заморозка
+JBE_MENU_SHOP_ITEMS_INVISIBLE_HAT = Шапка-невидимка
+JBE_MENU_SHOP_ITEMS_ARMOR = Бронежилет
+JBE_MENU_SHOP_SKILLS_CLOHING_GUARD = Одежда охраны
+JBE_MENU_SHOP_SKILLS_HEGRENADE = Осколочная граната
+
+
+JBE_MENU_ID_LATCHKEY_USE = !yЧтобы использовать !tотмычку!y, подойдите к двери и нажмите !g'c'!y.
+JBE_CHAT_ID_LATCHKEY_ERROR_DOOR = !yОшибка использования !tотмычки!y, дверь не найдена!y.
+JBE_MENU_ID_KOKAIN = !yПобочные эффекты !tкокаина!y: получаете в !tдва раза!y меньше урона.
+JBE_MENU_ID_INVISIBLE_HAT_HELP = !yВы одели !t'Шапка-невидимка'!y, вы будете невидимы в течении !g10 секунд!y!
+JBE_MENU_ID_INVISIBLE_HAT_REMOVE = !yДействие предмета !t'Шапка-невидимка'!y закончилось, вы снова видимы!
+JBE_CHAT_ID_CLOHING_GUARD_HELP = !yЧтобы одеть !tодежду охраны !yнажмите !g'z' !yчтобы снять одежду, нажмите ещё раз !g'z'!y.
+JBE_CHAT_ID_DRESSED_CLOTHING_GUARD = !yВы !tодели !yодежду охранника.
+JBE_CHAT_ID_REMOVE_CLOTHING_GUARD = !yВы !tсняли !yодежду охранника.
+JBE_CHAT_ID_BLOCKED_CLOTHING_GUARD = !yОдежда охранника !tзаблокирована!y во время проведения игр.
+
+JBE_MENU_SHOP_SKILLS_TITLE = Прокачка умений
+JBE_MENU_SHOP_SKILLS_HING_JUMP = Высокий прыжок
+JBE_MENU_SHOP_SKILLS_FAST_RUN = Быстрый бег
+JBE_MENU_SHOP_SKILLS_DOUBLE_JUMP = Двойной прыжок
+JBE_MENU_SHOP_SKILLS_RANDOM_GLOW = Случайное свечение
+JBE_MENU_SHOP_SKILLS_AUTO_BHOP = Автораспрыг
+JBE_MENU_SHOP_SKILLS_DOUBLE_DAMAGE = Двойной урон
+JBE_MENU_SHOP_SKILLS_LOW_GRAVITY = Низкая гравитация
+
+JBE_MENU_SHOP_OTHER_TITLE = Остальное
+JBE_MENU_SHOP_OTHER_CLOSE_CASE = Закрыть дело
+JBE_MENU_SHOP_OTHER_FREE_DAY = Свободный день
+JBE_MENU_SHOP_OTHER_RESOLUTION_VOICE = Разрешение на голос
+JBE_MENU_SHOP_OTHER_TRANSFER_GUARD = Перевод за охрану
+JBE_MENU_SHOP_OTHER_LOTTERY_TICKET = Моментальная лотерея
+JBE_MENU_SHOP_OTHER_PRANK_PRISONER = Подставить заключенного
+
+JBE_CHAT_ID_LOTTERY_WIN = !yПоздравляем! Вы выиграли в лотереи !g%d$!y.
+JBE_CHAT_ID_LOTTERY_LOSS = !yК сожалению ваш билет оказался проигрышный.
+JBE_MENU_PRANK_PRISONER_TITLE = Выберите кого подставить
+
+
+JBE_MENU_SHOP_GUARD_TITLE = Магазин охраны^n\dВаша скидка: %d%%
+JBE_MENU_SHOP_GUARD_STIMULATOR = Стимулятор
+JBE_MENU_SHOP_GUARD_RANDOM_GLOW = Случайное свечение
+JBE_MENU_SHOP_GUARD_LOTTERY_TICKET = Моментальная лотерея
+JBE_MENU_SHOP_GUARD_KOKAIN = Доза кокаина
+JBE_MENU_SHOP_GUARD_DOUBLE_JUMP = Двойной прыжок
+JBE_MENU_SHOP_GUARD_FAST_RUN = Быстрый бег
+JBE_MENU_SHOP_GUARD_LOW_GRAVITY = Низкая гравитация
+
+
+JBE_MENU_MONEY_TRANSFER_TITLE = Выберите кому переводить
+JBE_MENU_MONEY_YOU_AMOUNT = На Вашем счету: %d$
+JBE_MENU_MONEY_AMOUNT_TITLE = Выберете сумму перевода
+JBE_MENU_MONEY_SPECIFY_AMOUNT = Указать сумму
+JBE_CHAT_ID_ERROR_PARAMETERS = !yВы ввели !tневерные параметры !yоперации, попробуйте ещё раз.
+JBE_CHAT_ID_UNKNOWN_PLAYER = !tНедействительный индекс !yполучателя, попробуйте ещё раз.
+JBE_CHAT_ID_MIN_AMOUNT_TRANSFER = !tМинимальная !yсумма для перевода !g1$!y.
+JBE_CHAT_ID_SUFFICIENT_FUNDS = !yНа вашем счету !tнедостаточно средств !yдля перевода.
+JBE_CHAT_ALL_MONEY_TRANSFER = !t%s !yперевёл !g%d$ !yна счёт !t%s!y.
+
+
+JBE_MENU_CHIEF_TITLE = Меню начальника
+JBE_MENU_CHIEF_DOOR_OPEN = Открыть клетки
+JBE_MENU_CHIEF_DOOR_CLOSE = Закрыть клетки
+JBE_MENU_CHIEF_COUNTDOWN = Обратный отсчёт
+JBE_MENU_CHIEF_PRISONER_SEARCH = Обыскать заключённого
+JBE_MENU_CHIEF_FREE_DAY_CONTROL = Выдать|Забрать свободный день
+JBE_MENU_CHIEF_FREE_DAY_START = Начать Свободный день
+JBE_MENU_CHIEF_FREE_DAY_END = Завершить свободный день
+JBE_MENU_CHIEF_PUNISH_GUARD = Наказать охранника
+JBE_MENU_CHIEF_TRANSFER_CHIEF = Передать начальника
+JBE_MENU_CHIEF_TREAT_PRISONER = Вылечить заключённого
+
+JBE_MENU_COUNT_DOWN_TITLE = Обратный отсчёт
+JBE_MENU_COUNT_DOWN_10 = Десять секунд
+JBE_MENU_COUNT_DOWN_5 = Пять секунд
+JBE_MENU_COUNT_DOWN_3 = Три секунды
+JBE_MENU_COUNT_DOWN_TIME = Обратный отсчёт: %d
+JBE_MENU_COUNT_DOWN_TIME_END = Обратный отсчёт закончен
+
+JBE_CHAT_ID_NOT_TEAM_SEARCH = !yОбыскивать можно только заключённых.
+JBE_CHAT_ID_FOUND_WEAPON = !yУ заключённого !tобнаружено !yогнестрельное оружие.
+JBE_CHAT_ID_NOT_FOUND_WEAPON = !yУ заключённого !tотсутствует !yогнестрельное оружие.
+JBE_CHAT_ID_HELP_FOUND_WEAPON = !yЧтобы обыскать заключенного, подойдите к нему и наведите на него прицел.
+
+JBE_MENU_FREE_DAY_CONTROL_TITLE = Выберите кому Выдать|Забрать
+JBE_MENU_FREE_DAY_CONTROL_GIVE = выдать
+JBE_MENU_FREE_DAY_CONTROL_TAKE = забрать
+JBE_CHAT_ALL_CHIEF_TAKE_FREE_DAY = !yНачальник !t%s !yзабрал свободный день у !t%s!y.
+JBE_CHAT_ALL_CHIEF_GIVE_FREE_DAY = !yНачальник !t%s !yвыдал свободный день !t%s!y.
+
+JBE_MENU_PUNISH_GUARD_TITLE = Выберите кого наказать
+JBE_CHAT_ALL_PUNISH_GUARD = !yНачальник !t%s !yнаказал охранника !t%s!y.
+
+JBE_MENU_TRANSFER_CHIEF_TITLE = Выберите кому передать
+JBE_CHAT_ALL_TRANSFER_CHIEF = !yНачальник !t%s !yпередал полномочия !t%s!y.
+
+JBE_MENU_TREAT_PRISONER_TITLE = Выберите кого лечить
+JBE_CHAT_ALL_CHIEF_TREAT_PRISONER = !yНачальник !t%s !yвылечил заключенного !t%s!y.
+
+JBE_MENU_CHIEF_VOICE_CONTROL = Выдать|Забрать голос
+JBE_MENU_CHIEF_PRISONERS_DIVIDE_COLOR = Поделить заключенных по цвету
+JBE_MENU_CHIEF_MINI_GAME = Мини игры
+
+JBE_MENU_VOICE_CONTROL_TITLE = Выберите кому Выдать|Забрать
+JBE_MENU_CHIEF_VOICE_CONTROL_GIVE = выдать
+JBE_MENU_CHIEF_VOICE_CONTROL_TAKE = забрать
+JBE_CHAT_ALL_CHIEF_GIVE_VOICE = !yНачальник !t%s !yвыдал голос !t%s!y.
+JBE_CHAT_ALL_CHIEF_TAKE_VOICE = !yНачальник !t%s !yзабрал голос у !t%s!y.
+
+JBE_MENU_PRISONERS_DIVIDE_COLOR_TITLE = Выберите количество команд
+JBE_MENU_PRISONERS_DIVIDE_COLOR_2 = Две команды
+JBE_MENU_PRISONERS_DIVIDE_COLOR_3 = Три команды
+JBE_MENU_PRISONERS_DIVIDE_COLOR_4 = Четыре команды
+
+JBE_HUD_ID_YOU_TEAM_ORANGE = !yВы в команде !gоранжевых!y.
+JBE_HUD_ID_YOU_TEAM_GRAY = !yВы в команде !gсерых!y.
+JBE_HUD_ID_YOU_TEAM_YELLOW = !yВы в команде !gжёлтых!y.
+JBE_HUD_ID_YOU_TEAM_BLUE = !yВы в команде !gсиних!y.
+JBE_HUD_ID_YOU_TEAM_RED = !yВы в команде !gкрасных!y.
+
+JBE_MENU_MINI_GAME_TITLE = Мини игры
+JBE_MENU_MINI_GAME_SOCCER = Футбол
+JBE_MENU_MINI_GAME_BOXING = Бокс
+JBE_MENU_MINI_GAME_SPRAY = Высшее/Низшее лого
+JBE_MENU_MINI_GAME_DISTANCE_DROP = Дальность дропа
+JBE_MENU_MINI_GAME_FRIENDLY_FIRE = Огонь по своим
+JBE_MENU_MINI_GAME_RANDOM_SKIN = Случайная одежда
+
+JBE_MENU_SOCCER_TITLE = Управление футболом
+JBE_MENU_SOCCER_ENABLE = Включить футбол
+JBE_MENU_SOCCER_DISABLE = Выключить футбол
+JBE_MENU_SOCCER_ADD_BALL = Поставить мяч
+JBE_MENU_SOCCER_SUB_BALL = Убрать мяч
+JBE_MENU_SOCCER_UPDATE_BALL = Вернуть мяч на место
+JBE_MENU_SOCCER_WHISTLE = Дать свисток
+JBE_MENU_SOCCER_GAME_START = Начать матч
+JBE_MENU_SOCCER_GAME_END = Завершить матч
+JBE_MENU_SOCCER_TEAMS = Управление командами
+JBE_MENU_SOCCER_SCORE = Управление счётом
+
+JBE_MENU_SOCCER_TEAM_TITLE = Управление командами
+JBE_MENU_SOCCER_TEAM_DIVIDE_PRISONERS = Поделить заключенных
+JBE_MENU_SOCCER_TEAM_DIVIDE_ALL = Поделить всех
+JBE_MENU_SOCCER_TEAM_DESCRIPTION = Наведите прицел на игрока,^nи нажмите соответствующею кнопку^nчтобы добавить или удалить игрока.
+JBE_MENU_SOCCER_TEAM_ADD_RED = Добавить за красных
+JBE_MENU_SOCCER_TEAM_ADD_BLUE = Добавить за синих
+JBE_MENU_SOCCER_TEAM_SUB = Удалить
+
+JBE_MENU_SOCCER_SCORE_TITLE = Управление счётом
+JBE_MENU_SOCCER_SCORE_RED_ADD = Добавить гол красным
+JBE_MENU_SOCCER_SCORE_RED_SUB = Забрать гол у красных
+JBE_MENU_SOCCER_SCORE_BLUE_ADD = Добавить гол синим
+JBE_MENU_SOCCER_SCORE_BLUE_SUB = Забрать гол у синих
+JBE_MENU_SOCCER_SCORE_RESET = Обнулить счёт
+
+JBE_CHAT_ID_SOCCER_INSUFFICIENTLY_PLAYERS = !yНедостаточно игроков для начала матча.
+JBE_HUD_ID_SOCCER_SCORE_RED = КРАСНЫЕ
+JBE_HUD_ID_SOCCER_SCORE_BLUE = СИНИЕ
+
+JBE_MENU_BOXING_TITLE = Управление боксом
+JBE_MENU_BOXING_ENABLE = Включить бокс
+JBE_MENU_BOXING_DISABLE = Выключить бокс
+JBE_MENU_BOXING_GAME_START = Начать бой
+JBE_MENU_BOXING_GAME_END = Завершить бой
+JBE_MENU_BOXING_GAME_TEAM_START = Начать командный бой
+JBE_MENU_BOXING_GAME_TEAM_END = Завершить командный бой
+JBE_MENU_BOXING_TEAMS = Управление командами
+
+JBE_MENU_BOXING_TEAM_TITLE = Управление командами
+JBE_MENU_BOXING_TEAM_DIVIDE = Поделить всех заключенных
+JBE_MENU_BOXING_TEAM_DESCRIPTION = Наведите прицел на игрока,^nи нажмите соответствующею кнопку^nчтобы добавить или удалить игрока.
+JBE_MENU_BOXING_TEAM_ADD_RED = Добавить за красных
+JBE_MENU_BOXING_TEAM_ADD_BLUE = Добавить за синих
+JBE_MENU_BOXING_TEAM_SUB = Удалить
+
+JBE_CHAT_ID_BOXING_INSUFFICIENTLY_PLAYERS = !yНедостаточно игроков для начала боя.
+
+JBE_CHAT_ID_MINI_GAME_SPRAY = !yВсем заключённым !tобнулён таймер!y рисования логотипа.
+JBE_CHAT_ID_MINI_GAME_DISTANCE_DROP = !yВсем заключённым выдан 'Desert Eagle' без патронов.
+JBE_CHAT_ID_MINI_GAME_RANDOM_SKIN = !yВсе заключённые переодеты в !tслучайную одежду!y.
+
+JBE_MENU_KILL_REASON_TITLE = Причина убийства: \r%s
+JBE_MENU_KILL_REASON_0 = Не выполнил приказ
+JBE_MENU_KILL_REASON_1 = Проиграл в игру
+JBE_MENU_KILL_REASON_2 = Попытка нападения
+JBE_MENU_KILL_REASON_3 = Ношение оружия
+JBE_MENU_KILL_REASON_4 = Был в розыске
+JBE_MENU_KILL_REASON_5 = Зашёл в оружейную
+JBE_MENU_KILL_REASON_6 = Залез в нычку
+JBE_MENU_KILL_REASON_7 = Случайно
+JBE_CHAT_ALL_KILL_REASON = !t%s !yубил !t%s!y. Причина: !g%L!y.
+JBE_CHAT_ID_KILLED_USER_DISCONNECT = !yУбитый игрок !tвышел!y с сервера.
+JBE_MENU_KILLED_USERS_TITLE = Список убитых игроков
+
+
+JBE_MENU_VOTE_DAY_MODE_TITLE = Голосование за режим игры
+JBE_MENU_VOTE_DAY_MODE_TIME_END = Окончание через: %d
+JBE_MENU_VOTE_DAY_MODE_BLOCKED = Блок %d
+
+JBE_DAY_MODE_GHOSTS = Призраки
+JBE_DAY_MODE_BIRTHDAY = День рождения
+JBE_DAY_MODE_RINGOLEVIO = Чай чай выручай
+JBE_DAY_MODE_SPARTA = Спарта
+JBE_DAY_MODE_HIDE_ADN_SEEK = Прятки
+JBE_DAY_MODE_PREDATOR = Хищник
+
+
+JBE_CHAT_ID_PLAYERS_NOT_VALID = !yПодходящие игроки не найдены.
+JBE_CHAT_ALL_AUTO_FREE_DAY = !yЗаключённый !t%s !yполучит свободный день в следующем раунде.
+
+
+JBE_MENU_LAST_PRISONER_TITLE = Что Вы хотите...
+JBE_MENU_LAST_PRISONER_FREE_DAY = Свободный день
+JBE_MENU_LAST_PRISONER_MONEY = Наличные %d$
+JBE_MENU_LAST_PRISONER_VOICE = Голос на 1 раунд
+JBE_MENU_LAST_TAKE_WEAPONS = Забрать оружие у охраны
+JBE_MENU_LAST_PRISONER_CHOICE_DUEL = Выбор дуэли
+
+JBE_MENU_CHOICE_DUEL_TITLE = Выберите дуэль
+JBE_MENU_CHOICE_DUEL_DEAGLE = Дуэль на 'Пистолетах'
+JBE_MENU_CHOICE_DUEL_M3 = Дуэль на 'Дробовиках'
+JBE_MENU_CHOICE_DUEL_HEGRENADE = Дуэль на 'Гранатах'
+JBE_MENU_CHOICE_DUEL_M249 = Дуэль на 'Пулемётах'
+JBE_MENU_CHOICE_DUEL_AWP = Дуэль на 'Снайперках'
+JBE_MENU_CHOICE_DUEL_KNIFE = Дуэль на 'Кулаках'
+
+JBE_MENU_DUEL_USERS = Выберите противника
+
+JBE_ALL_HUD_DUEL_START_READY = %L^n%s против %s^nНачало через %d секунд!
+JBE_ALL_HUD_DUEL_TIMER_ATTACK = Стреляет %s^nАвтовыстрел через %d секунд!
+JBE_ALL_HUD_DUEL_DEAGLE = Дуэль на 'Пистолетах'
+JBE_ALL_HUD_DUEL_M3 = Дуэль на 'Дробовиках'
+JBE_ALL_HUD_DUEL_HEGRENADE = Дуэль на 'Гранатах'
+JBE_ALL_HUD_DUEL_M249 = Дуэль на 'Пулемётах'
+JBE_ALL_HUD_DUEL_AWP = Дуэль на 'Снайперках'
+JBE_ALL_HUD_DUEL_KNIFE = Дуэль на 'Кулаках'
+
+
+JBE_MENU_MANAGE_SOUND_TITLE = Управление звуками
+JBE_MENU_MANAGE_SOUND_STOP_MP3 = Остановить музыку
+JBE_MENU_MANAGE_SOUND_STOP_ALL = Остановить все звуки
+JBE_MENU_MANAGE_SOUND_ROUND_SOUND = Музыка в конце раунда
+JBE_CHAT_ID_NOW_PLAYING = Сейчас играет
+
+JBE_MENU_VIP_TITLE = Вип меню
+JBE_MENU_VIP_RESPAWN = Воскреснуть \r[%d]
+JBE_MENU_VIP_HEALTH = Подлечиться \r[%d]
+JBE_MENU_VIP_MONEY = Получить %d$ \r[раз в %d рнд]
+JBE_MENU_VIP_INVISIBLE = Невидимость \r[охрана] [раз в %d рнд]
+JBE_MENU_VIP_HP_AP = 250HP и 250 AP \r[раз в %d рнд]
+JBE_MENU_VIP_VOICE = Голос \r[раз в %d рнд]
+
+JBE_MENU_ADMIN_TITLE = Админ меню
+JBE_MENU_ADMIN_KICK = Кикнуть игрока
+JBE_MENU_ADMIN_BAN = Забанить игрока
+JBE_MENU_ADMIN_SLAP = Ударить/Убить игрока
+JBE_MENU_ADMIN_TEAM = Сменить команду игроку
+JBE_MENU_ADMIN_MAP = Сменить карту
+JBE_MENU_ADMIN_VOTE_MAP = Голосование за карту
+
+JBE_MENU_SUPER_ADMIN_TITLE = Супер админ меню
+JBE_MENU_SUPER_ADMIN_RESPAWN = Воскреснуть \r[%d]
+JBE_MENU_SUPER_ADMIN_HEALTH = Подлечиться \r[%d]
+JBE_MENU_SUPER_ADMIN_MONEY = Получить %d$ \r[раз в %d рнд]
+JBE_MENU_SUPER_ADMIN_GOD = Бесмертие \r[начальник] [раз в %d рнд]
+JBE_MENU_SUPER_ADMIN_FOOTSTEPS = Бесшумные шаги \r[раз в %d рнд]
+JBE_MENU_SUPER_ADMIN_BLOCKED_GUARD = Запретить вход за охрану
+
+JBE_MENU_BLOCKED_GUARD_TITLE = Выберите кому запретить
+
+JBE_ID_HUD_STATUS_TEXT_PRISONER = Заключённый
+JBE_ID_HUD_STATUS_TEXT_GUARD = Охранник
+JBE_ID_HUD_STATUS_TEXT = %L: %s^nHP: %d | AP: %d | %d$
+
+
+JBE_MENU_NEXT = Далее
+JBE_MENU_BACK = Назад
+JBE_MENU_EXIT = Выход
+JBE_MENU_ENABLE = Включено
+JBE_MENU_DISABLE = Выключено
